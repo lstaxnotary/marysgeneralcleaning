@@ -186,7 +186,14 @@ nav{border-bottom:none;box-shadow:0 2px 14px rgba(16,49,46,.08)}
 <link rel="alternate" hreflang="en" href="https://marysgeneralcleaning.com/">
 <link rel="alternate" hreflang="es" href="https://marysgeneralcleaning.com/es.html">
 <link rel="alternate" hreflang="x-default" href="https://marysgeneralcleaning.com/">
-</head>
+<style id="hero-photo">
+.hero{min-height:560px!important;background:linear-gradient(150deg,rgba(12,63,58,.88),rgba(15,118,110,.62) 60%,rgba(20,184,166,.25)),url(/hero.jpg) center/cover!important}
+.hero p.lead{font-size:1.25rem}
+.hero h1 .hl{color:#ffe9a8!important}
+@media(max-width:760px){.hero{min-height:0!important;padding:96px 0 70px!important}}
+.sticky-call{display:none}
+@media(max-width:760px){.sticky-call{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#f59e0b;color:#10312e;text-align:center;font-weight:800;padding:14px;border-radius:30px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.25)}}
+</style></head>
 <body>
 
 <nav><div class="wrap nav-inner">
@@ -347,5 +354,5 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const marysLinks=[{"label": "Residential cleaning", "text": "Hello MARYS, I would like information about residential cleaning.", "url": "https://wa.me/13057078504?text=Hello+MARYS%2C+I+would+like+information+about+residential+cleaning."}, {"label": "Commercial / office", "text": "Hello MARYS, I would like information about commercial or office cleaning.", "url": "https://wa.me/13057078504?text=Hello+MARYS%2C+I+would+like+information+about+commercial+or+office+cleaning."}, {"label": "Deep cleaning", "text": "Hello MARYS, I would like information about deep cleaning.", "url": "https://wa.me/13057078504?text=Hello+MARYS%2C+I+would+like+information+about+deep+cleaning."}, {"label": "Move-in / move-out", "text": "Hello MARYS, I would like information about move-in or move-out cleaning.", "url": "https://wa.me/13057078504?text=Hello+MARYS%2C+I+would+like+information+about+move-in+or+move-out+cleaning."}, {"label": "Not sure", "text": "Hello MARYS, I would like information about cleaning services.", "url": "https://wa.me/13057078504?text=Hello+MARYS%2C+I+would+like+information+about+cleaning+services."}];
 document.querySelectorAll("[data-marys-service]").forEach(button=>button.addEventListener("click",()=>{const item=marysLinks[Number(button.dataset.marysService)];document.querySelectorAll("[data-marys-service]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));document.getElementById("marys-message").textContent=item.text;document.getElementById("marys-whatsapp").href=item.url;document.querySelector(".marys-review").hidden=false;}));
 </script>
-</body>
+<a class="sticky-call" href="tel:+13057078504">Call (305) 707-8504</a></body>
 </html>
