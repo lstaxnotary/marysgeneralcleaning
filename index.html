@@ -358,6 +358,6 @@ document.querySelectorAll("[data-marys-service]").forEach(button=>button.addEven
 <a class="sticky-call" href="tel:+17868734449">Call (786) 873-4449</a><script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
 <script src="https://files.bpcontent.cloud/2026/12/13/15/20261213151240-5OUDK6YK.js" defer></script>
 <script src="/marys-chat-text.js" defer></script>
-<script>(function(){try{if(localStorage.getItem("marys_chat_auto_opened"))return;}catch(e){return;}if(!window.botpress||!window.botpress.on)return;window.botpress.on("webchat:initialized",function(){setTimeout(function(){try{if(localStorage.getItem("marys_chat_auto_opened"))return;localStorage.setItem("marys_chat_auto_opened","1");}catch(e){return;}window.botpress.open();},7000);});})();</script>
+<script>(function(){var K="marys_chat_auto_opened";try{if(localStorage.getItem(K))return;}catch(e){return;}if(!window.botpress||!window.botpress.on)return;window.botpress.on("webchat:initialized",function(){setTimeout(function(){try{if(localStorage.getItem(K))return;localStorage.setItem(K,"1");}catch(e){return;}var tries=0;(function openIt(){tries++;try{window.botpress.open();}catch(e){}setTimeout(function(){var ok=false;try{var r=document.getElementById("fab-root");ok=!!(r&&r.shadowRoot&&r.shadowRoot.querySelector(".bpWebchat"));}catch(e){}if(!ok&&tries<4){openIt();}},2500);})();},7000);});})();</script>
 </body>
 </html>
